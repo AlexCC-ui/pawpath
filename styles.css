@@ -1,0 +1,27 @@
+/* Root Variables (Light Mode)  */
+:root {
+    --bg-color: #F8F6F2;
+    --text-color: #1E1E1E;
+    --secondary-text: #4A4A4A;
+    --accent: #C26D52;
+    --card-bg: #FFFFFF;
+}
+/* Dark Mode Variables */
+.dark-mode {
+    --bg-color: #121212;
+    --text-color: #F5F5F5;
+    --secondary-text: #CFCFCF;
+    --accent: #E08968;
+    --card-bg: #1E1E1E;
+}
+/* Global Styles                */
+body {
+    margin: 0;
+    font-family: 'Source Sans 3', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+.container {
+    width: 1280px;
+    margin: 0 auto;
+}
