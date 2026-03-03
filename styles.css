@@ -14,14 +14,35 @@
     --accent: #E08968;
     --card-bg: #1E1E1E;
 }
-/* Global Styles                */
+/* Global Styles */
 body {
     margin: 0;
     font-family: 'Source Sans 3', sans-serif;
     background-color: var(--bg-color);
     color: var(--text-color);
 }
+/* Apply Poppins to ALL headings */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    margin-top: 0;
+}
+/* Logo slightly bolder */
+.logo {
+    font-weight: 700;
+}
 .container {
     width: 1280px;
     margin: 0 auto;
+}
+
+/* Header */
+header {
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
