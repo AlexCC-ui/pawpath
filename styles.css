@@ -46,3 +46,81 @@ header {
     justify-content: space-between;
     align-items: center;
 }
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    padding: 0;
+    margin: 0;
+}
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+.toggle-btn {
+    padding: 8px 16px;
+    background-color: var(--accent);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-family: 'Source Sans 3', sans-serif;
+    border-radius: 4px;
+}
+
+.toggle-btn:hover {
+    opacity: 0.9;
+}
+/* Hero Section */
+
+.hero {
+    padding: 100px 0;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h2 {
+    font-size: 44px;
+    margin-bottom: 20px;
+}
+.hero-text p {
+    font-size: 18px;
+    color: var(--secondary-text);
+}
+
+.btn-primary {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 28px;
+    background-color: var(--accent);
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
+
+/* Hero Image Styling */
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
