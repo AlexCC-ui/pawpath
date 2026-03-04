@@ -139,6 +139,59 @@ header {
 .alt-bg {
     background-color: var(--card-bg);
 }
+
+/* Contact Form Styling */
+form {
+    max-width: 600px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+input,
+textarea {
+    padding: 10px;
+    font-family: 'Source Sans 3', sans-serif;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+
+/* Error styling */
+.error-message {
+    color: #d93025;
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+input.error,
+textarea.error {
+    border-color: #d93025;
+}
+
+/* Success message */
+.success-message {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: var(--card-bg);
+    border-left: 4px solid var(--accent);
+    display: none;
+}
+
 /* Footer */
 footer {
     padding: 30px 0;
