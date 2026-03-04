@@ -2,7 +2,7 @@
 :root {
     --bg-color: #F8F6F2;
     --text-color: #1E1E1E;
-    --secondary-text: #4A4A4A;
+    --secondary-text: #6B8E73;
     --accent: #C26D52;
     --card-bg: #FFFFFF;
 }
@@ -10,7 +10,7 @@
 .dark-mode {
     --bg-color: #121212;
     --text-color: #F5F5F5;
-    --secondary-text: #CFCFCF;
+    --secondary-text: #8FAF98;
     --accent: #E08968;
     --card-bg: #1E1E1E;
 }
@@ -123,4 +123,18 @@ header {
     width: 100%;
     border-radius: 12px;
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+/* Section Styling */
+.section {
+    padding: 80px 0;
+}
+
+.alt-bg {
+    background-color: var(--card-bg);
+}
+/* Footer */
+footer {
+    padding: 30px 0;
+    text-align: center;
+    border-top: 1px solid rgba(0,0,0,0.1);
 }
